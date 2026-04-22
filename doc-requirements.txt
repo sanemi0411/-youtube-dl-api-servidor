@@ -1,2 +1,2 @@
-sphinxcontrib-httpdomain >= 1.4.0
+sphinxcontrib-httpdomain >= 2.0.0
 -r requirements.txt
